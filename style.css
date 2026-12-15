@@ -25,8 +25,7 @@ article{padding:20px 24px;background:#142235;border-radius:12px;margin:15px 0}
 article p{margin:10px 0 0}
 img{float:right;width:22%;border-radius:12px;margin:0 0 18px 18px}
 footer{padding:32px 0;color:#95b0cc;font-size:14px}
-@media(max-width:600px){nav{gap:13px;font-size:14px}dl div{display:block}img{float:none;display:block;width:100px;margin:0 0 16px}header p{font-size:16px}}
-@media print{nav,footer,.download{display:none}*{color:black!important;background:white!important}body{font-size:11pt;width:100%}article,header{break-inside:avoid;padding:6px}h2{margin:12px 0}dl div{padding:3px}}
+@media screen and (max-width:600px){nav{gap:13px;font-size:14px}dl div{display:block}img{float:none;display:block;width:100px;margin:0 0 16px}header p{font-size:16px}}
 
 .skills, .education {
   background: #142235;
@@ -57,11 +56,34 @@ td small {color: #abc1d6; letter-spacing: normal; font-weight: 400}
   table {min-width: 560px; font-size: 14px}
   th, td {padding: 10px}
 }
+
+@page { size: A4; margin: 12mm 14mm }
 @media print {
-  header img {display: none}
-  .skills > div, th, td {padding: 4px 8px}
-  .skills > div, tr {break-inside: avoid}
-  h2 {break-after: avoid}
-  .education, .skills {overflow: visible}
-  table {font-size: 10pt}
+  nav, footer, .download, article a { display: none }
+  * { background: transparent; color: inherit; border-radius: 0 }
+  body { width: 100%; margin: 0; background: white; color: #17293b; font: 11pt/1.3 Arial, sans-serif }
+  header, article, .skills, .education, thead { background: none; border: 0; padding: 0; margin: 0; overflow: visible; border-radius: 0 }
+  header { min-height: 31mm; border-bottom: 1.5pt solid #17635e }
+  header img { display: block; float: right; width: 22mm; height: auto; margin: 0 0 0 5mm; border-radius: 3pt }
+  h1, h3, tbody th, .skills dd, header p { color: #17293b }
+  h1 { font-size: 24pt; margin: 2pt 0; letter-spacing: normal }
+  header p { font-size: 12pt; margin: 0 0 5pt }
+  .links { display: block; font-size: 9.5pt }
+  .links a { margin-right: 9pt; white-space: nowrap }
+  small, .skills dt, thead th, dt { font: bold 9.5pt/1.2 Arial, sans-serif; color: #155852; letter-spacing: normal }
+  h2 { clear: both; margin: 12pt 0 5pt; font-size: 13pt; color: #155852; border: 0; border-bottom: .8pt solid #90aaa9; padding: 0 0 2pt; break-after: avoid }
+  main > p { margin: 4pt 0 }
+  header + p { margin-top: 8pt }
+  .skills, .education, article, tr { break-inside: avoid }
+  .skills > div { display: block; padding: 3pt 0; border-color: #ccd6db }
+  .skills dt { float: left; width: 95pt; line-height: 14pt }
+  .skills dd { margin-left: 100pt; overflow-wrap: normal }
+  h3 { font-size: 11pt; margin: 6pt 0 1pt }
+  article p { margin: 2pt 0 }
+  table { table-layout: fixed; font-size: 9.5pt; line-height: 1.2 }
+  th, td { padding: 5pt 5pt; border: .6pt solid #a0b3bb; vertical-align: middle }
+  thead th:first-child { width: 29% }
+  thead th:nth-child(2) { width: 41% }
+  thead th:nth-child(n+3) { width: 15% }
+  td small { font: 9pt/1.2 Arial, sans-serif; color: #384e61 }
 }
