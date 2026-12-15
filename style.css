@@ -27,3 +27,41 @@ img{float:right;width:22%;border-radius:12px;margin:0 0 18px 18px}
 footer{padding:32px 0;color:#95b0cc;font-size:14px}
 @media(max-width:600px){nav{gap:13px;font-size:14px}dl div{display:block}img{float:none;display:block;width:100px;margin:0 0 16px}header p{font-size:16px}}
 @media print{nav,footer,.download{display:none}*{color:black!important;background:white!important}body{font-size:11pt;width:100%}article,header{break-inside:avoid;padding:6px}h2{margin:12px 0}dl div{padding:3px}}
+
+.skills, .education {
+  background: #142235;
+  border: 1px solid #2e435a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.skills > div {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 6px 20px;
+  padding: 13px 20px;
+  align-items: baseline;
+}
+.skills dt, thead th {color: #70e4ce; font-weight: 600}
+.skills dd {overflow-wrap: anywhere; color: #e0e9f4}
+.skills > div:last-child {border: 0}
+.education {overflow-x: auto}
+table {width: 100%; border-collapse: collapse; text-align: left; line-height: 1.5}
+th, td {padding: 15px; vertical-align: top}
+thead {background: #1b3047}
+tbody tr {border-top: 1px solid #30445a}
+tbody th {width: 29%; color: #edf5ff; font-weight: 600}
+td:last-child {white-space: nowrap}
+td small {color: #abc1d6; letter-spacing: normal; font-weight: 400}
+@media screen and (max-width: 680px) {
+  .skills > div {grid-template-columns: 1fr; padding: 12px 16px}
+  table {min-width: 560px; font-size: 14px}
+  th, td {padding: 10px}
+}
+@media print {
+  header img {display: none}
+  .skills > div, th, td {padding: 4px 8px}
+  .skills > div, tr {break-inside: avoid}
+  h2 {break-after: avoid}
+  .education, .skills {overflow: visible}
+  table {font-size: 10pt}
+}
