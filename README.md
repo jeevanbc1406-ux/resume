@@ -16,4 +16,4 @@ With PHP 8 installed, open a terminal in this folder and run `php -S localhost:3
 The application is a classroom demo. It does not save submissions or email receipts. Use sample data. The local jQuery 3.7.1 file is distributed under the MIT license. script.js handles USN formatting, mobile validation and printing. style.css controls desktop, mobile and print layouts.
 
 ## Public deployment with Render
-Create a GitHub repository containing Dockerfile, render.yaml, README.md and the public folder at the repository root. In Render choose New > Blueprint, connect that repository, review the free web service and deploy. Render runs the PHP Apache container. Open the assigned onrender.com URL and submit the test above. GitHub Pages alone cannot run this server-side code.
+In the Render dashboard select New > Web Service. Connect GitHub and select jeevanbc1406-ux/resume. Choose branch assignment-2, runtime Docker, and the Free instance. Leave Root Directory blank. Deploy and test the assigned onrender.com URL with the example above. The master branch hosts Assignment 1 separately. Do not merge these branches.
