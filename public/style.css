@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(94%,1050px);background:#eef2f8;color:#152844;font:16px/1.5 Arial,sans-serif}
+header,.actions,dl div{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header{padding:26px 0;color:#576780;font-size:14px}
+b{color:#152844;font-size:19px}
+.mark{background:#19367a;color:white;border-radius:10px;padding:10px;font-size:16px}
+main{display:grid;grid-template-columns:35% 1fr;background:white;border-radius:22px;overflow:hidden;box-shadow:0 16px 50px #18316b12}
+aside{padding:48px 10% 0;background:#19367a;color:white;display:flex;flex-direction:column}
+small{font-weight:bold;letter-spacing:2px;color:#2853ac;font-size:12px}
+aside small{color:#ffc16c}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-1.5px;margin:26px 0 0}
+aside p{color:#d7e3ff;line-height:1.7}
+svg{width:125%;margin:auto -12.5% 0;display:block}
+section{padding:6%;min-width:0}
+h2{margin:0;font-size:28px;letter-spacing:-.8px}
+section p{color:#5f6f83;margin:3px 0 24px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+label{font-size:14px;font-weight:bold}
+input,select{display:block;width:100%;padding:12px;border:1px solid #bbc7d8;border-radius:8px;background:#fbfcff;font:15px Arial;color:#183051;margin-top:6px;height:46px}
+:focus-visible{outline:3px solid #7495ec;outline-offset:2px}
+label:last-of-type,.actions{grid-column:1/-1}
+.actions{padding-top:22px;border-top:1px solid #dae2ee;margin-top:8px}
+button{background:#204eb9;color:white;padding:14px 24px;border:0;border-radius:9px;font:bold 16px Arial;cursor:pointer}
+button:hover{background:#143887}
+button span{margin-left:18px}
+a{color:#304e82;text-underline-offset:4px;font-size:14px}
+footer{text-align:center;color:#586983;padding:20px;font-size:13px}
+em,[role=alert]{color:#ab2031;font-style:normal}
+dl div{border-top:1px solid #dce4ed;padding:10px 0}
+dt{color:#536683}
+dd{text-align:right;margin:0;font-weight:bold;overflow-wrap:anywhere}
+@media(max-width:820px){main{display:block}aside{padding:24px}svg,br{display:none}h1{margin:8px 0}aside p{margin:0}}
+@media(max-width:580px){form{grid-template-columns:1fr;gap:14px}dl div{display:block}dd{text-align:left}header>span{display:none}button{padding:13px}}
+@page{size:A4;margin:18mm}
+@media print{body,main,aside{background:white;color:black;width:100%;box-shadow:none}main{display:block}aside{padding:0}aside p,aside small,svg,br,.actions,section p{display:none}h1{font-size:23pt;margin:0}section{padding:16pt 0}dl div{display:flex;break-inside:avoid}dd{text-align:right}}
